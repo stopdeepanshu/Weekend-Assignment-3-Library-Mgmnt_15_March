@@ -14,7 +14,7 @@
 
 <context-param>
     <param-name>contextConfigLocation</param-name>
-    <param-value>com.claim.config.SpringConfig</param-value>
+    <param-value>org.insurance.config.SpringConfig</param-value>
 </context-param>
 
 <listener>

@@ -16,9 +16,7 @@ public class AuthInterceptor extends AbstractInterceptor {
         Object user = session.get("user");
 
         if (user == null) {
-
             return "login";
-
         }
 
         return invocation.invoke();

@@ -1,35 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
-  <display-name>claim-management-system</display-name>
-  <welcome-file-list>
-    <welcome-file>login.jsp</welcome-file>
-  </welcome-file-list>
-
- <context-param>
-    <param-name>contextClass</param-name>
-    <param-value>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+	id="WebApp_ID" version="4.0">
+	<display-name>claim-management-system</display-name>
+	<!-- this will not change in browser but in serverlogs, tomcat Manager, and in the deployement tools -->
+	
+	<welcome-file-list>
+		<welcome-file>login.jsp</welcome-file>
+	</welcome-file-list>
+	
+	<context-param>
+		<param-name>contextClass</param-name>
+		<param-value>
         org.springframework.web.context.support.AnnotationConfigWebApplicationContext
     </param-value>
-</context-param>
+	</context-param>
 
-<context-param>
-    <param-name>contextConfigLocation</param-name>
-    <param-value>org.insurance.config.SpringConfig</param-value>
-</context-param>
+	<context-param>
+		<param-name>contextConfigLocation</param-name>
+		<param-value>org.insurance.config.SpringConfig</param-value>
+	</context-param>
+	<!-- i have writte Spring Configuration class to bind -->
 
-<listener>
-    <listener-class>
-        org.springframework.web.context.ContextLoaderListener
-    </listener-class>
-</listener>
- <filter>
-  <filter-name>struts2</filter-name>
-  <filter-class>org.apache.struts2.dispatcher.filter.StrutsPrepareAndExecuteFilter</filter-class>
- </filter>
+	<listener>
+		<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
+	</listener>
+	<!-- work with "org.insurance.config.SpringConfig" Ye Spring container start karta hai jab application start hoti hai. -->
+	
+	<filter>
+		<filter-name>struts2</filter-name>
+		<filter-class>org.apache.struts2.dispatcher.filter.StrutsPrepareAndExecuteFilter</filter-class>
+	</filter>
+	<!-- means every request will be handled by struts2  -->
 
- <filter-mapping>
-  <filter-name>struts2</filter-name>
-  <url-pattern>/*</url-pattern>
- </filter-mapping>
+	<filter-mapping>
+		<filter-name>struts2</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping>
 
 </web-app>

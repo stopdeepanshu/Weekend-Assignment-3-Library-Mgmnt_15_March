@@ -14,15 +14,16 @@ public class Claim {
 	private int id;
 
 	private String claimNumber;
+	
+	@PostPersist
+    public void generateClaimNumber() {
+        this.claimNumber = "D" + (1000 + id);
+    }
 
 	private Date accidentDate;
-
 	private String accidentAddress;
-
 	private String claimantName;
-
 	private Date claimantDob;
-
 	private String status;
 
 	public int getId() {

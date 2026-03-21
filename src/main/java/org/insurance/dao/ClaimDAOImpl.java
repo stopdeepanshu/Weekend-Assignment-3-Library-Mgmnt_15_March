@@ -4,21 +4,23 @@ import java.util.List;
 
 import org.hibernate.Session;
 import org.hibernate.Transaction;
+import org.hibernate.query.Query;
 import org.insurance.model.Claim;
+import org.insurance.model.User;
 import org.insurance.util.HibernateUtil;
 import org.springframework.stereotype.Repository;
 
 @Repository
 public class ClaimDAOImpl implements ClaimDAO {
-
+	
     @Override
     public void saveClaim(Claim claim) {
-
+    	
         Session session = HibernateUtil.getSessionFactory().openSession();
+        
         Transaction tx = session.beginTransaction();
 
         session.save(claim);
-
         tx.commit();
         session.close();
     }
@@ -27,11 +29,12 @@ public class ClaimDAOImpl implements ClaimDAO {
     public List<Claim> getAllClaims() {
 
         Session session = HibernateUtil.getSessionFactory().openSession();
-
-        List<Claim> list = session.createQuery("from Claim order by id desc", Claim.class).list();
-
+        Query<Claim> query = session.createQuery("from Claim order by id desc", Claim.class);
+        query.setCacheable(true);
+        
+        List<Claim> list = query.list();
         session.close();
-
+         
         return list;
     }
 
@@ -55,9 +58,9 @@ public class ClaimDAOImpl implements ClaimDAO {
         Transaction tx = session.beginTransaction();
 
         session.update(claim);
-
+        
         tx.commit();
-
+       
         session.close();
     }
     

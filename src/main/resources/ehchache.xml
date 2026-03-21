@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ehcache>
+
+<!--
+
+maxEntriesLocalHeap: Max objects stored in memory 
+timeToIdleSeconds: Remove if not used for some time
+timeToLiveSeconds: Remove after fixed time
+eternal: Never expire (true/false)
+
+-->
+    <defaultCache
+        eternal="false"
+        maxEntriesLocalHeap="1000" 
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"/>
+
+    <cache name="org.insurance.model.User"
+        maxEntriesLocalHeap="500"
+        timeToIdleSeconds="300"
+        timeToLiveSeconds="600"/>
+
+</ehcache>

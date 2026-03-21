@@ -1,4 +1,5 @@
 <%@ page contentType="text/html;charset=UTF-8"%>
+<%@ taglib prefix="s" uri="/struts-tags"%>
 
 <!DOCTYPE html>
 <html>
@@ -13,42 +14,63 @@
 
 <style>
 body {
-	background: linear-gradient(135deg, #ff6b00, #ff9f43);
+	background: linear-gradient(135deg, #dbeafe, #f0f9ff);
 	height: 100vh;
 	display: flex;
 	justify-content: center;
 	align-items: center;
-	font-family: Arial;
+	font-family: 'Segoe UI', sans-serif;
 }
 
-/* Login Card */
+/* Glass Card */
 .login-card {
-	width: 400px;
+	width: 380px;
+	border-radius: 20px;
+	padding: 25px;
+	background: rgba(255, 255, 255, 0.7);
+	backdrop-filter: blur(10px);
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
 	border: none;
-	border-radius: 12px;
-	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 /* Header */
 .login-header {
-	background: #ff6b00;
-	color: white;
-	border-radius: 12px 12px 0 0;
-	padding: 15px;
 	text-align: center;
 	font-size: 22px;
-	font-weight: bold;
+	font-weight: 600;
+	color: #2563eb;
+	margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-control {
+	border-radius: 10px;
+	border: 1px solid #dbeafe;
+	padding: 10px;
+	transition: 0.3s;
+}
+
+.form-control:focus {
+	border-color: #93c5fd;
+	box-shadow: 0 0 8px rgba(147, 197, 253, 0.5);
 }
 
 /* Button */
-.btn-orange {
-	background: #ff6b00;
+.btn-soothing {
+	background: #60a5fa;
 	color: white;
-	font-weight: bold;
+	border-radius: 10px;
+	font-weight: 500;
+	transition: 0.3s;
 }
 
-.btn-orange:hover {
-	background: #e65c00;
+.btn-soothing:hover {
+	background: #3b82f6;
+}
+
+/* Error message */
+#msg {
+	font-size: 14px;
 }
 </style>
 
@@ -56,61 +78,86 @@ body {
 
 <body>
 
-	<div class="card login-card">
+	<div class="login-card">
 
 		<div class="login-header">Insurance Claim System</div>
 
-		<div class="card-body">
-
-			<div class="mb-3">
-
-				<label class="form-label">Username</label> <input type="text"
-					id="username" class="form-control">
-
-			</div>
-
-			<div class="mb-3">
-
-				<label class="form-label">Password</label> <input type="password"
-					id="password" class="form-control">
-
-			</div>
-
-			<button class="btn btn-orange w-100" onclick="login()">Login</button>
-
-			<div id="msg" class="text-danger mt-3 text-center"></div>
-
+		<div id="msg" class="text-danger mt-3 text-center"></div>
+	
+		<div class="mb-3">
+			<label class="form-label">Username</label> <input type="text"
+				id="username" class="form-control">
+			<div class="field-error text-danger" id="usernameError"></div>
 		</div>
+
+		<div class="mb-3">
+			<label class="form-label">Password</label> <input type="password"
+				id="password" class="form-control">
+			<div class="field-error text-danger" id="passwordError"></div>
+		</div>
+
+		<button class="btn btn-soothing w-100" onclick="login()">Login</button>
+
 
 	</div>
 
 	<script>
+		function clearErrors() {
+			$(".field-error").text("");
+		}
+
 		function login() {
 
-			$.ajax({
+			clearErrors(); // 🔥 important
 
+			let username = $("#username").val().trim();
+			let password = $("#password").val().trim();
+
+			let isValid = true;
+
+			if (!username) {
+				$("#usernameError").text("Username is required ❗");
+				isValid = false;
+			}
+
+			if (!password) {
+				$("#passwordError").text("Password is required ❗");
+				isValid = false;
+			}
+
+			if (!isValid)
+				return;
+
+			$.ajax({
 				url : "login.action",
 				type : "POST",
+				dataType : "json",
 
 				data : {
-					username : $("#username").val(),
-					password : $("#password").val()
+					username : username,
+					password : password
 				},
 
-				success : function() {
+				success : function(res) {
 
-					window.location = "claimList.jsp";
+					if (res.success) {
+						$("#msg").removeClass("text-danger").addClass(
+								"text-success").text("Login successful! ");
 
+						setTimeout(function() {
+							window.location = "claimList.jsp";
+						}, 1500);
+
+					} else {
+						$("#msg").text("Invalid credentials!!");
+					}
 				},
 
 				error : function() {
-
-					$("#msg").text("Invalid login");
-
+					$("#msg").removeClass("text-success").addClass(
+							"text-danger").text("Server error");
 				}
-
 			});
-
 		}
 	</script>
 

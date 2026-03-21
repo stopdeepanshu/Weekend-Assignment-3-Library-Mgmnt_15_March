@@ -1,9 +1,9 @@
 package org.insurance.service;
 
-import org.insurance.model.User;
+import org.insurance.dto.UserDTO;
 
 public interface UserService {
 
-    User login(String username, String password);
+    UserDTO login(String username, String password);
 
 }

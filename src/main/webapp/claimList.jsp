@@ -1,10 +1,17 @@
 <%@ page contentType="text/html;charset=UTF-8"%>
-<%@ page import="org.insurance.model.User"%>
+<%@ page import="org.insurance.dto.UserDTO"%>
 
 <%
-User user = (User) session.getAttribute("user");
+UserDTO user = (UserDTO) session.getAttribute("user");
 boolean isManager = user != null && "MANAGER".equalsIgnoreCase(user.getRole());
 boolean isCSR = user != null && "CSR".equalsIgnoreCase(user.getRole());
+%>
+
+<%
+if (user == null) {
+	response.sendRedirect("errorPage.jsp");
+	return;
+}
 %>
 
 <!DOCTYPE html>
@@ -19,100 +26,120 @@ boolean isCSR = user != null && "CSR".equalsIgnoreCase(user.getRole());
 
 <style>
 body {
-	background: linear-gradient(135deg, #ff6b00, #ff9f43);
+	background: linear-gradient(135deg, #dbeafe, #f0f9ff);
 	min-height: 100vh;
 	padding-top: 40px;
-	font-family: Arial;
+	font-family: 'Segoe UI', sans-serif;
 }
 
-/* Main container */
 .claim-container {
 	max-width: 1100px;
 	margin: auto;
 }
 
-/* Card */
 .claim-card {
 	border: none;
-	border-radius: 12px;
-	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+	border-radius: 20px;
+	background: rgba(255, 255, 255, 0.75);
+	backdrop-filter: blur(10px);
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
 }
 
-/* Header */
-.card-header-orange {
-	background: #ff6b00;
-	color: white;
+.card-header-soft {
+	color: #2563eb;
 	font-size: 22px;
-	font-weight: bold;
+	font-weight: 600;
+	background: transparent;
+	border-bottom: 1px solid #e0f2fe;
 }
 
-/* Buttons */
-.btn-orange {
-	background: #ff6b00;
+.btn-soft {
+	background: #60a5fa;
 	color: white;
-	font-weight: bold;
+	border-radius: 8px;
+	font-weight: 500;
 }
 
-.btn-orange:hover {
-	background: #e65c00;
+.btn-soft:hover {
+	background: #3b82f6;
 }
 
-/* Table */
+.btn-light-soft {
+	background: #e0f2fe;
+	border-radius: 8px;
+}
+
+.btn-light-soft:hover {
+	background: #bae6fd;
+}
+.table {
+	border-radius: 10px;
+	overflow: hidden;
+}
+
 .table thead {
-	background: #ff6b00;
-	color: white;
+	background: #bfdbfe;
+	color: #1e3a8a;
+}
+
+.table-hover tbody tr:hover {
+	background-color: #f0f9ff;
 }
 </style>
 
 </head>
 
 <body>
+<div class="container claim-container">
 
-	<div class="container claim-container">
+    <div class="card claim-card">
 
-		<div class="card claim-card">
+        <div class="card-header card-header-soft">
+            <div class="d-flex justify-content-between align-items-center">
+                <span>Claim Management</span>
+                <button class="btn btn-light-soft btn-sm" onclick="logout()">Logout</button>
+            </div>
 
-			<div
-				class="card-header card-header-orange d-flex justify-content-between align-items-center">
+            <div id="msg" class="msg-center text-danger"></div>
+        </div>
 
-				<span>Claim Management</span>
+        <div class="card-body">
 
-				<button class="btn btn-danger btn-sm" onclick="logout()">Logout</button>
+            <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
 
-			</div>
+                <% if (isCSR) { %>
+                    <a href="claimForm.jsp" class="btn btn-soft">+ Create Claim</a>
+                <% } %>
 
-			<div class="card-body">
+                <input type="text" id="searchInput"
+                       class="form-control search-box"
+                       placeholder="🔍 Search claims...">
 
-				<%
-				if (isCSR) {
-				%>
-				<a href="claimForm.jsp" class="btn btn-orange mb-3">Create Claim</a>
-				<%
-				}
-				%>
+            </div>
 
-				<table class="table table-bordered table-hover">
+         
+            <table class="table table-bordered table-hover">
 
-					<thead>
-						<tr>
-							<th>ID</th>
-							<th>Claim Number</th>
-							<th>Name</th>
-							<th>Address</th>
-							<th>Status</th>
-							<th>Actions</th>
-						</tr>
-					</thead>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Claim Number</th>
+                        <th>Name</th>
+                        <th>Address</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
 
-					<tbody id="claimTable"></tbody>
+                <tbody id="claimTable"></tbody>
 
-				</table>
+            </table>
 
-			</div>
+        </div>
 
-		</div>
+    </div>
 
-	</div>
+</div>
 
 	<script>
 		$(document).ready(function() {
@@ -121,8 +148,7 @@ body {
 
 		function loadClaims() {
 
-			$
-					.ajax({
+			$.ajax({
 
 						url : "getAllClaims.action",
 
@@ -135,7 +161,7 @@ body {
 
 										let badge = "";
 
-										if (c.status === "NEW")
+										if (c.status && c.status.trim().toUpperCase() === "NEW")
 											badge = "<span class='badge bg-warning'>NEW</span>";
 
 										if (c.status === "OPEN")
@@ -156,27 +182,34 @@ body {
 										rows += "<td>";
 	<%if (isCSR) {%>
 		if (c.status === "NEW") {
+
 											rows += "<button class='btn btn-secondary btn-sm me-2' onclick='editClaim("
 													+ c.id + ")'>Edit</button>";
-											rows += "<button class='btn btn-orange btn-sm me-2' onclick='submitClaim("
+
+											rows += "<button class='btn btn-soft btn-sm me-2' onclick='submitClaim("
 													+ c.id
 													+ ")'>Submit</button>";
+
+											rows += "<button class='btn btn-danger btn-sm' onclick='deleteClaim("
+													+ c.id
+													+ ")'>Delete</button>";
+
 										}
 	<%}%>
 		
 	<%if (isManager) {%>
 		if (c.status !== "APPROVED") {
-											rows += "<button class='btn btn-warning btn-sm me-2' onclick='editClaim("
+
+											rows += "<button class='btn btn-light-soft btn-sm me-2' onclick='editClaim("
 													+ c.id + ")'>Edit</button>";
+
 											rows += "<button class='btn btn-success btn-sm me-2' onclick='approveClaim("
 													+ c.id
 													+ ")'>Approve</button>";
+
 										}
 	<%}%>
-		rows += "<button class='btn btn-danger btn-sm' onclick='deleteClaim("
-												+ c.id + ")'>Delete</button>";
-
-										rows += "</td>";
+		rows += "</td>";
 										rows += "</tr>";
 
 									});
@@ -196,17 +229,14 @@ body {
 		function submitClaim(id) {
 
 			$.ajax({
-
 				url : "submitClaim.action",
 				type : "POST",
 				data : {
 					id : id
 				},
-
 				success : function() {
 					loadClaims();
 				}
-
 			});
 
 		}
@@ -214,19 +244,15 @@ body {
 		function approveClaim(id) {
 
 			$.ajax({
-
 				url : "approveClaim.action",
 				type : "POST",
 				data : {
 					id : id
 				},
-
 				success : function() {
 					loadClaims();
 				}
-
 			});
-
 		}
 
 		function deleteClaim(id) {
@@ -235,31 +261,38 @@ body {
 				return;
 
 			$.ajax({
-
 				url : "deleteClaim.action",
 				type : "POST",
 				data : {
 					id : id
 				},
-
 				success : function() {
 					loadClaims();
 				}
-
 			});
 
 		}
+		
+		
+		$("#searchInput").on("keyup", function () {
+
+		    let value = $(this).val().toLowerCase();
+
+		    $("#claimTable tr").filter(function () {
+
+		        $(this).toggle($(this).text().toLowerCase().indexOf(value) > -1);
+
+		    });
+
+		});
 
 		function logout() {
 
 			$.ajax({
-
 				url : "logout.action",
-
 				success : function() {
 					window.location = "login.jsp";
 				}
-
 			});
 
 		}

@@ -1,0 +1,302 @@
+2026-03-17 03:16:07.167 INFO  [http-nio-8080-exec-13] org.insurance.action.ClaimAction - Claim saved successfully with ID: 31 by user: csr
+2026-03-17 03:53:06.361 INFO  [http-nio-8080-exec-2] org.insurance.action.ClaimAction - Claim saved successfully with ID: 32 by user: csr
+2026-03-18 17:40:55.045 INFO  [http-nio-8080-exec-2] org.insurance.action.ClaimAction - Claim saved successfully with ID: 33 by user: csr
+2026-03-19 00:23:52.161 INFO  [http-nio-8080-exec-15] org.insurance.action.ClaimAction - Claim saved successfully with ID: 34 by user: csr
+2026-03-19 00:29:01.709 INFO  [http-nio-8080-exec-25] org.insurance.action.ClaimAction - Claim saved successfully with ID: 35 by user: csr
+2026-03-19 00:30:17.707 INFO  [http-nio-8080-exec-31] org.insurance.action.ClaimAction - Claim saved successfully with ID: 36 by user: csr
+2026-03-19 00:34:26.996 INFO  [http-nio-8080-exec-1] org.insurance.action.ClaimAction - Claim saved successfully with ID: 37 by user: csr
+2026-03-19 00:37:31.936 INFO  [http-nio-8080-exec-2] org.insurance.action.ClaimAction - Claim saved successfully with ID: 38 by user: csr
+2026-03-19 02:43:34.176 INFO  [http-nio-8080-exec-11] org.insurance.action.ClaimAction - Claim saved successfully with ID: 39 by user: csr
+2026-03-19 02:49:53.757 INFO  [http-nio-8080-exec-20] org.insurance.action.ClaimAction - Claim saved successfully with ID: 40 by user: csr
+2026-03-19 02:57:17.570 INFO  [http-nio-8080-exec-2] org.insurance.action.ClaimAction - Claim saved successfully with ID: 41 by user: csr
+2026-03-19 03:07:10.098 INFO  [http-nio-8080-exec-3] org.insurance.action.ClaimAction - Claim saved successfully with ID: 42 by user: csr
+2026-03-19 03:35:05.681 INFO  [http-nio-8080-exec-9] org.insurance.action.ClaimAction - Claim saved successfully with ID: 43 by user: csr
+2026-03-19 03:36:06.418 INFO  [http-nio-8080-exec-1] org.insurance.action.ClaimAction - Claim saved successfully with ID: 44 by user: csr
+2026-03-19 03:40:18.353 INFO  [http-nio-8080-exec-8] org.insurance.action.ClaimAction - Claim saved successfully with ID: 45 by user: csr
+2026-03-19 03:47:01.803 INFO  [http-nio-8080-exec-9] org.insurance.action.ClaimAction - Claim saved successfully with ID: 46 by user: csr
+2026-03-19 03:50:35.918 INFO  [http-nio-8080-exec-2] org.insurance.action.ClaimAction - Claim saved successfully with ID: 47 by user: csr
+2026-03-19 03:54:10.598 INFO  [http-nio-8080-exec-8] org.insurance.action.ClaimAction - Claim saved successfully with ID: 48 by user: csr
+2026-03-19 03:55:00.735 INFO  [http-nio-8080-exec-7] org.insurance.action.ClaimAction - Claim saved successfully with ID: 49 by user: csr
+2026-03-19 03:59:23.779 INFO  [http-nio-8080-exec-9] org.insurance.action.ClaimAction - Claim saved successfully with ID: 50 by user: csr
+2026-03-19 04:07:36.209 INFO  [http-nio-8080-exec-4] org.insurance.action.ClaimAction - Claim saved successfully with ID: 51 by user: csr
+2026-03-19 04:59:43.475 INFO  [http-nio-8080-exec-10] org.insurance.action.ClaimAction - Claim saved successfully with ID: 52 by user: csr
+2026-03-21 17:06:53.572 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 17:06:53.606 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 17:20:31.988 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 17:20:32.000 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 17:24:50.480 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 17:24:50.492 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 17:52:28.274 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 17:52:28.285 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 17:59:22.989 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 17:59:22.995 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:01:35.994 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:01:36.016 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:05:24.894 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:05:24.911 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:05:51.035 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:05:51.071 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:05:53.081 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:05:53.111 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:06:21.984 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:06:22.008 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:16:47.305 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:16:47.321 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:17:10.901 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Updating claim ID: 48
+2026-03-21 18:17:11.034 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 48
+2026-03-21 18:17:12.100 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:17:12.118 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:17:48.898 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Updating claim ID: 45
+2026-03-21 18:17:48.918 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 45
+2026-03-21 18:17:49.973 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:17:49.984 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:19:21.558 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Updating claim ID: 48
+2026-03-21 18:19:21.562 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 48
+2026-03-21 18:19:22.648 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:19:22.657 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:19:31.205 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Updating claim ID: 48
+2026-03-21 18:19:31.210 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 48
+2026-03-21 18:19:32.286 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:19:32.307 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:43:21.451 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:43:21.469 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 18:43:21.469 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 18:43:21.542 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:07:43.645 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:07:43.660 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:07:43.667 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:07:43.728 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:07:53.671 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Updating claim ID: 48
+2026-03-21 19:07:53.777 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 48
+2026-03-21 19:07:53.777 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:07:53.789 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:07:54.840 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:07:54.873 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:07:54.873 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:07:54.897 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:08:26.189 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Entering claim save method.
+2026-03-21 19:08:26.248 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Claim saved successfully with ID: 53
+2026-03-21 19:08:26.248 INFO  [http-nio-8080-exec-4] org.insurance.action.ClaimAction - Claim saved successfully with ID: 53 by user: csr
+2026-03-21 19:08:26.248 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:08:26.265 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:08:27.322 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:08:27.346 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:08:27.346 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:08:27.362 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:10:04.993 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Updating claim ID: 43
+2026-03-21 19:10:05.012 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 43
+2026-03-21 19:10:05.012 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:05.012 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:10:06.095 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:06.116 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:10:06.117 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:06.133 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:10:17.527 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Updating claim ID: 43
+2026-03-21 19:10:17.527 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 43
+2026-03-21 19:10:17.527 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:17.539 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:10:17.544 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:17.561 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:10:17.561 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:17.584 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 29
+2026-03-21 19:10:54.438 WARN  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Deleting claim with ID: 10
+2026-03-21 19:10:54.462 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Claim deleted succesfully.
+2026-03-21 19:10:54.462 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:54.467 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:56.172 WARN  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Deleting claim with ID: 10
+2026-03-21 19:10:56.172 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Claim deleted succesfully.
+2026-03-21 19:10:56.176 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:56.176 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:56.200 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:56.269 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:56.270 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:56.306 INFO  [http-nio-8080-exec-9] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.013 WARN  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Deleting claim with ID: 10
+2026-03-21 19:10:57.014 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Claim deleted succesfully.
+2026-03-21 19:10:57.015 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.016 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.035 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.036 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.038 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.054 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.703 WARN  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Deleting claim with ID: 10
+2026-03-21 19:10:57.703 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Claim deleted succesfully.
+2026-03-21 19:10:57.703 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.710 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.727 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.735 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.735 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.769 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.778 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.803 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:10:57.805 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:10:57.819 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 28
+2026-03-21 19:11:02.184 WARN  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Deleting claim with ID: 6
+2026-03-21 19:11:02.211 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Claim deleted succesfully.
+2026-03-21 19:11:02.211 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:11:02.221 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 27
+2026-03-21 19:11:02.228 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:11:02.242 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 27
+2026-03-21 19:11:02.243 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:11:02.259 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 27
+2026-03-21 19:18:54.777 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:18:54.785 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 19
+2026-03-21 19:18:54.785 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:18:54.800 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 19
+2026-03-21 19:19:39.158 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:19:41.617 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:19:43.499 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:20:35.560 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:20:35.572 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 18
+2026-03-21 19:20:35.572 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:20:35.622 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 18
+2026-03-21 19:20:45.249 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:20:45.271 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 18
+2026-03-21 19:20:45.271 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:20:45.288 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 18
+2026-03-21 19:21:19.942 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Entering claim save method.
+2026-03-21 19:21:20.028 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Claim saved successfully with ID: 54
+2026-03-21 19:21:20.028 INFO  [http-nio-8080-exec-3] org.insurance.action.ClaimAction - Claim saved successfully with ID: 54 by user: csr
+2026-03-21 19:21:20.028 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:21:20.042 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 19
+2026-03-21 19:21:21.094 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:21:21.117 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 19
+2026-03-21 19:21:21.117 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:21:21.131 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 19
+2026-03-21 19:21:34.295 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:26:27.627 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:26:27.638 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:26:27.639 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:26:27.649 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:26:30.895 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Updating claim ID: 15
+2026-03-21 19:26:30.917 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 15
+2026-03-21 19:26:30.917 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:26:30.928 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:26:30.928 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:26:30.944 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:26:30.959 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:26:30.982 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:37:52.861 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:37:52.868 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:37:52.868 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:37:52.883 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:38:18.713 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:38:18.730 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:38:18.731 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:38:18.739 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:38:41.924 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:38:41.941 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:38:41.941 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:38:41.950 INFO  [http-nio-8080-exec-8] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:38:52.483 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Updating claim ID: 15
+2026-03-21 19:38:52.506 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 15
+2026-03-21 19:38:52.506 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:38:52.517 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:38:53.562 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:38:53.578 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:38:53.579 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:38:53.586 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:04.885 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Updating claim ID: 15
+2026-03-21 19:39:04.901 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Claim updated successfully with ID: 15
+2026-03-21 19:39:04.901 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:04.901 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:04.920 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:04.934 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:04.934 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:04.936 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:17.104 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:17.119 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:17.120 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:17.130 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:29.392 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:29.408 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:29.409 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:29.415 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:51.517 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:51.528 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:39:51.528 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:39:51.537 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:40:32.776 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:40:32.795 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:40:32.795 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:40:32.803 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:40:46.438 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:40:46.453 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:40:46.454 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:40:46.459 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:41:44.568 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:41:44.568 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:41:44.568 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:41:44.585 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:43:07.019 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:43:07.032 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:43:07.032 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:43:07.039 INFO  [http-nio-8080-exec-3] org.insurance.service.ClaimServiceImpl - Total claims fetched: 15
+2026-03-21 19:43:30.675 WARN  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Deleting claim with ID: 14
+2026-03-21 19:43:30.702 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Claim deleted succesfully.
+2026-03-21 19:43:30.702 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:43:30.704 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 19:43:30.712 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:43:30.716 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 19:43:30.722 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 19:43:30.734 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:02:54.421 INFO  [http-nio-8080-exec-17] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:02:54.433 INFO  [http-nio-8080-exec-17] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:02:54.439 INFO  [http-nio-8080-exec-17] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:02:54.489 INFO  [http-nio-8080-exec-17] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:03:07.954 INFO  [http-nio-8080-exec-11] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:03:07.972 INFO  [http-nio-8080-exec-11] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:03:07.973 INFO  [http-nio-8080-exec-11] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:03:07.982 INFO  [http-nio-8080-exec-11] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:04:45.420 INFO  [http-nio-8080-exec-19] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:04:45.441 INFO  [http-nio-8080-exec-19] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:04:45.441 INFO  [http-nio-8080-exec-19] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:04:45.452 INFO  [http-nio-8080-exec-19] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:05:44.545 INFO  [http-nio-8080-exec-15] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:05:44.556 INFO  [http-nio-8080-exec-15] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:05:44.563 INFO  [http-nio-8080-exec-15] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:05:44.599 INFO  [http-nio-8080-exec-15] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:14:57.362 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:14:57.379 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:14:57.379 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:14:57.434 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:21.780 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:21.805 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:21.806 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:21.819 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:39.247 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:39.271 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:39.272 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:39.284 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:39.907 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:39.926 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:39.927 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:39.938 INFO  [http-nio-8080-exec-1] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.111 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.125 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.125 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.139 INFO  [http-nio-8080-exec-6] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.268 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.284 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.285 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.292 INFO  [http-nio-8080-exec-7] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.483 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.497 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.497 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.505 INFO  [http-nio-8080-exec-10] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.569 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.585 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:15:40.585 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:15:40.596 INFO  [http-nio-8080-exec-2] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:18:30.607 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:18:30.634 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:18:30.635 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:18:30.649 INFO  [http-nio-8080-exec-4] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:18:34.136 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:18:34.151 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:18:34.152 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:18:34.161 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:19:24.062 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:19:24.072 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14
+2026-03-21 21:19:24.081 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Fetching all claims from database.
+2026-03-21 21:19:24.129 INFO  [http-nio-8080-exec-5] org.insurance.service.ClaimServiceImpl - Total claims fetched: 14

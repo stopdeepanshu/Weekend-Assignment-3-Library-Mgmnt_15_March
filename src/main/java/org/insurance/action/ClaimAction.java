@@ -1,162 +1,217 @@
 package org.insurance.action;
 
-import java.util.Date;
+import java.time.LocalDate;
+import java.time.Period;
+import java.time.ZoneId;
 import java.util.List;
 import java.util.Map;
-
 import javax.servlet.http.HttpSession;
-
+import org.apache.log4j.Logger;
 import org.apache.struts2.ServletActionContext;
+import org.insurance.dto.UserDTO;
 import org.insurance.model.Claim;
-import org.insurance.model.User;
 import org.insurance.service.ClaimService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
-
 import com.opensymphony.xwork2.ActionSupport;
 
+import lombok.Data;
+
 @Component
+@Data
 public class ClaimAction extends ActionSupport {
 
-    private Claim claim;
-    private List<Claim> claims;
-    private int id;
-   
+//	UserDto userDto = new UserDto();
 
-    @Autowired
-    private ClaimService claimService;
-    
-    public Map<String, List<String>> getFieldErrors() {
-        return super.getFieldErrors();
-    }
- 
-    public String saveClaim() {
-    	
-    	if (hasFieldErrors()) {
-            return INPUT;
-        }
-    	
-        HttpSession session = ServletActionContext.getRequest().getSession();
-        User user = (User) session.getAttribute("user");
+	private Claim claim;
+	private List<Claim> claims;
+	private int id;
 
-        if (user != null && "CSR".equalsIgnoreCase(user.getRole())) {
-            claim.setStatus("NEW"); 
-        }
+	@Autowired
+	private ApiResponse response;
 
-        claimService.saveClaim(claim);
-        return SUCCESS;
-    }
-    
-  
-	/*
-	 * public void validateSaveClaim() {
-	 * 
-	 * Date today = new Date();
-	 * 
-	 * if (claim.getClaimNumber() == null ||
-	 * claim.getClaimNumber().trim().isEmpty()) { addFieldError("claimNumber",
-	 * "Claim Number is required"); }
-	 * 
-	 * if (claim.getAccidentAddress() == null ||
-	 * claim.getAccidentAddress().trim().isEmpty()) {
-	 * addFieldError("accidentAddress", "Accident Address is required"); }
-	 * 
-	 * if (claim.getClaimantName() == null ||
-	 * claim.getClaimantName().trim().isEmpty()) { addFieldError("claimantName",
-	 * "Claimant Name is required"); }
-	 * 
-	 * // Accident Date Validation if (claim.getAccidentDate() == null) {
-	 * addFieldError("accidentDate", "Accident Date is required"); } else if
-	 * (claim.getAccidentDate().after(today)) { addFieldError("accidentDate",
-	 * "Accident date cannot be in the future"); }
-	 * 
-	 * // Claimant DOB Validation if (claim.getClaimantDob() == null) {
-	 * addFieldError("claimantDob", "Date of Birth is required"); } else { if
-	 * (claim.getClaimantDob().after(today)) { addFieldError("claimantDob",
-	 * "Date of Birth cannot be in the future"); } else {
-	 * 
-	 * // Age Calculation long ageInMillis = today.getTime() -
-	 * claim.getClaimantDob().getTime(); long years = ageInMillis / (1000L * 60 * 60
-	 * * 24 * 365);
-	 * 
-	 * if (years < 18) { addFieldError("claimantDob",
-	 * "Claimant must be at least 18 years old"); } } } }
-	 */
-   
+	private static final Logger logger = Logger.getLogger(ClaimAction.class);
 
-    public String listClaims() {
-        claims = claimService.getAllClaims();
-        return SUCCESS;
-    }
+	@Autowired
+	private ClaimService claimService;
 
-    public String editClaim() {
-        claim = claimService.getClaimById(id);
-        return SUCCESS;
-    }
+	public Map<String, List<String>> getFieldErrors() {
+		return super.getFieldErrors();
+	}
 
-    public String updateClaim() {
-        HttpSession session = ServletActionContext.getRequest().getSession();
-        User user = (User) session.getAttribute("user");
+	public ApiResponse getResponse() {
+		return response;
+	}
 
-        if (user != null) {
-            if ("CSR".equalsIgnoreCase(user.getRole()) && "NEW".equalsIgnoreCase(claim.getStatus())) {
-               
-            } else if ("MANAGER".equalsIgnoreCase(user.getRole())) {
-               
-                claim.setStatus("OPEN");
-            } else {
-                return ERROR; 
-            }
-        }
+	public String saveClaim() {
 
-        claimService.updateClaim(claim);
-        return SUCCESS;
-    }
+		if (hasFieldErrors()) {
+			response.setSuccess(false);
+			response.setErrors(getFieldErrors());
+			return SUCCESS;
+		}
 
-    public String deleteClaim() {
-        claimService.deleteClaim(id);
-        return SUCCESS;
-    }
+		HttpSession session = ServletActionContext.getRequest().getSession();
+		UserDTO user = (UserDTO) session.getAttribute("user");
 
-    public String approveClaim() {
-        Claim existingClaim = claimService.getClaimById(id);
-        existingClaim.setStatus("APPROVED");
-        claimService.updateClaim(existingClaim);
-       
+		if (user != null && "CSR".equalsIgnoreCase(user.getRole())) {
+			claim.setStatus("NEW");
+		}
 
-        return SUCCESS;
-    }
-    
-    
+		claimService.saveClaim(claim);
+		response.setSuccess(true);
+		logger.info("Claim saved successfully with ID: " + claim.getId() + " by user: " + user.getUsername());
+		return SUCCESS;
+	}
 
-    public String submitClaim() {
+	public void validateSaveClaim() {
 
-        HttpSession session = ServletActionContext.getRequest().getSession();
-        User user = (User) session.getAttribute("user");
+		if (claim.getAccidentDate() == null) {
+			addFieldError("claim.accidentDate", "Accident Date is required");
+		}
 
-        if (user != null && "CSR".equalsIgnoreCase(user.getRole())) {
+		if (claim.getAccidentAddress() == null || claim.getAccidentAddress().trim().isEmpty()) {
+			addFieldError("claim.accidentAddress", "Accident Address is required");
+		}
 
-            Claim existingClaim = claimService.getClaimById(id);
+		if (claim.getClaimantName() == null || claim.getClaimantName().trim().isEmpty()) {
 
-            if (existingClaim != null && "NEW".equalsIgnoreCase(existingClaim.getStatus())) {
+			addFieldError("claim.claimantName", "Claimant Name is required");
+		}
 
-                existingClaim.setStatus("OPEN");
-                claimService.updateClaim(existingClaim);
+		if (claim.getClaimantDob() == null) {
+			addFieldError("claim.claimantDob", "Claimant DOB is required");
+		}
 
-                System.out.println("Claim submitted: " + existingClaim.getId() +
-                        " by user: " + user.getUsername());
-            }
-        }
+		if (claim.getClaimantDob() != null) {
 
-        return SUCCESS;
-    }
+			LocalDate dob = claim.getClaimantDob().toInstant().atZone(ZoneId.systemDefault()).toLocalDate();
 
-    public void setClaim(Claim claim) { this.claim = claim; }
-    public Claim getClaim() { return claim; }
+			int age = Period.between(dob, LocalDate.now()).getYears();
 
-    public List<Claim> getClaims() { return claims; }
-    public void setClaims(List<Claim> claims) { this.claims = claims; }
+			if (age < 18) {
+				addFieldError("claim.claimantDob", "You are under age. Claimant must be 18+");
+			}
+		}
+	}
 
-    public int getId() { return id; }
-    public void setId(int id) { this.id = id; }
+	public String listClaims() {
+		claims = claimService.getAllClaims();
+		return SUCCESS;
+	}
+
+	public String editClaim() {
+		claim = claimService.getClaimById(id);
+		return SUCCESS;
+	}
+
+	public String updateClaim() {
+
+		if (hasFieldErrors()) {
+			response.setSuccess(false);
+			response.setErrors(getFieldErrors());
+			return SUCCESS;
+		}
+
+		HttpSession session = ServletActionContext.getRequest().getSession();
+		UserDTO user = (UserDTO) session.getAttribute("user");
+
+		Claim existingClaim = claimService.getClaimById(claim.getId());
+
+		if (existingClaim == null) {
+			return ERROR;
+		}
+
+		existingClaim.setClaimNumber(claim.getClaimNumber());
+		existingClaim.setAccidentAddress(claim.getAccidentAddress());
+		existingClaim.setAccidentDate(claim.getAccidentDate());
+		existingClaim.setClaimantName(claim.getClaimantName());
+		existingClaim.setClaimantDob(claim.getClaimantDob());
+
+		if (user != null) {
+			if ("MANAGER".equalsIgnoreCase(user.getRole())) {
+				existingClaim.setStatus("OPEN");
+			}
+		}
+		response.setSuccess(true);
+		claimService.updateClaim(existingClaim);
+		return SUCCESS;
+	}
+
+	public void validateUpdateClaim() {
+
+		if (claim.getAccidentDate() == null) {
+			addFieldError("claim.accidentDate", "Accident Date is required");
+		}
+
+		if (claim.getAccidentAddress() == null || claim.getAccidentAddress().trim().isEmpty()) {
+			addFieldError("claim.accidentAddress", "Accident Address is required");
+		}
+
+		if (claim.getClaimantName() == null || claim.getClaimantName().trim().isEmpty()) {
+			addFieldError("claim.claimantName", "Claimant Name is required");
+		}
+
+		if (claim.getClaimantDob() == null) {
+			addFieldError("claim.claimantDob", "Claimant DOB is required");
+		}
+
+		if (claim.getClaimantDob() != null) {
+
+			LocalDate dob = claim.getClaimantDob().toInstant().atZone(ZoneId.systemDefault()).toLocalDate();
+
+			int age = Period.between(dob, LocalDate.now()).getYears();
+
+			if (age < 18) {
+				addFieldError("claim.claimantDob", "You are under age. Claimant must be 18+");
+			}
+		}
+	}
+
+	public String deleteClaim() {
+
+		claimService.deleteClaim(id);
+		return SUCCESS;
+	}
+
+	public String approveClaim() {
+
+		HttpSession session = ServletActionContext.getRequest().getSession(false);
+
+		if (session == null || session.getAttribute("user") == null) {
+			return LOGIN;
+		}
+
+		UserDTO user = (UserDTO) session.getAttribute("user");
+
+		if (!"MANAGER".equalsIgnoreCase(user.getRole())) {
+			return ERROR; // or show message
+		}
+
+		Claim existingClaim = claimService.getClaimById(id);
+		existingClaim.setStatus("APPROVED");
+		claimService.updateClaim(existingClaim);
+		return SUCCESS;
+	}
+
+	public String submitClaim() {
+		HttpSession session = ServletActionContext.getRequest().getSession();
+
+		UserDTO user = (UserDTO) session.getAttribute("user");
+
+		if (user != null && "CSR".equalsIgnoreCase(user.getRole())) {
+
+			Claim existingClaim = claimService.getClaimById(id);
+
+			if (existingClaim != null && "NEW".equalsIgnoreCase(existingClaim.getStatus())) {
+
+				existingClaim.setStatus("OPEN");
+				claimService.updateClaim(existingClaim);
+
+			}
+		}
+
+		return SUCCESS;
+	}
+
 }
